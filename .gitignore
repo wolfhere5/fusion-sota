@@ -1,0 +1,17 @@
+# Global datasets
+/Datasets/
+
+# Project-local datasets
+**/dataset/
+**/test_data/
+**/getTestData/
+
+# Training and inference outputs
+**/result/
+**/results/
+**/logs/
+**/temp/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
